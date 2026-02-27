@@ -1,0 +1,11 @@
+install python first
+open cmd prompt for accessing python
+python --version  - to get the version
+notepad filename.py -to create a new python file
+python filename.py  -to execute a file after saving it
+mkdir dirname - is to create a directory
+dir  -to list the files inside a dir
+cd .. to come out of present directory
+cd directoryname - to go inside a directory
+start filename - to open a existing file
+
